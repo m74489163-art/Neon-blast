@@ -1,0 +1,8 @@
+{
+  "name": "Neon Blast",
+  "description": "A neon-themed 8x8 Block Blast puzzle game with touch-friendly drag and drop, combo bonuses, and light/dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
